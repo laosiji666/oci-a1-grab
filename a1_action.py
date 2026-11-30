@@ -19,10 +19,7 @@ cfg = {
 with open("key.pem", "w") as f:
     f.write(os.environ["OCI_KEY"].strip() + "\n")
 
-SSH_PUB = os.environ.get(
-    "SSH_PUB",
-    "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBM6mpPcT08pODcmRr/qB6qGghEVYqkQ6I0PHNltdZp4 oracle-a1",
-)
+SSH_PUB = os.environ["SSH_PUB"]
 
 tenancy = cfg["tenancy"]
 identity = oci.identity.IdentityClient(cfg)

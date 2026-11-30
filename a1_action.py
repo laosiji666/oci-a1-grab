@@ -49,7 +49,7 @@ details = oci.core.models.LaunchInstanceDetails(
     availability_domain=ad,
     display_name=os.environ.get("INSTANCE_NAME", "my-vps-1"),
     shape="VM.Standard.A1.Flex",
-    shape_config=oci.core.models.LaunchInstanceShapeConfigDetails(ocpus=1, memory_in_gbs=6),
+    shape_config=oci.core.models.LaunchInstanceShapeConfigDetails(ocpus=1, memory_in_gbs=4),
     source_details=oci.core.models.InstanceSourceViaImageDetails(
         image_id=img.id, boot_volume_size_in_gbs=50),
     create_vnic_details=oci.core.models.CreateVnicDetails(

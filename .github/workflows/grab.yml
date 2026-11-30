@@ -5,6 +5,10 @@ on:
     - cron: "*/5 * * * *"
   workflow_dispatch:
 
+concurrency:
+  group: grab
+  cancel-in-progress: false
+
 jobs:
   try:
     runs-on: ubuntu-latest
